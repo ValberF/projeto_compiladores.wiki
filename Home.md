@@ -11,7 +11,8 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ### Bibliotecas:
 
-### Palavras Reservadas: 
+### Palavras Reservadas:
+A linguagem C contém uma coleção de palavras reservadas previamente e cada uma foi colocada como uma possibilidade para o token de palavras reservadas.
 
 ### Tipos de dados:
 
