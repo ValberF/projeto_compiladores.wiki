@@ -11,5 +11,6 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ### Bibliotecas
 
+***
 
-***asdfasdfasdf
+fadsfad
