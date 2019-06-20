@@ -1,5 +1,5 @@
 # Introdução
-> O compilador é um programa de computador que tem como função traduzir uma determinada linguagem programação de origem para outra linguagem de destino. A principal utilização de um compilador é para traduzir o código-fonte de uma linguagem de programação de alto nível para uma linguagem de nível inferior e então criar o programa executável.
+> Um compilador é um programa de computador que tem como função traduzir uma determinada linguagem programação de origem para outra linguagem de destino. A principal utilização de um compilador é para traduzir o código-fonte de uma linguagem de programação de alto nível para uma linguagem de nível inferior e então criar o programa executável.
 
 ##  Analisador Léxico
 
