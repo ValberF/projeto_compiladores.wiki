@@ -9,8 +9,43 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ## Definições da linguagem
 
-### Bibliotecas
+### Bibliotecas:
 
-***
+### Palavras Reservadas: 
 
-fadsfad
+### Tipos de dados:
+
+### Struct:
+
+### Endereço:
+
+### Condicionais:
+
+### Laços:
+
+### Operadores matemáticos:
+
+### Operadores lógicos:
+
+### Operadores bit a bit:
+
+### Operadores de comparação:
+
+### Operadores de atribuição:
+
+### Representação dos números inteiros:
+
+### Representação dos números de ponto flutuante:
+
+### Strings:
+
+### Caracteres:
+
+### Variáveis:
+
+### Símbolos:
+
+### Vetor:
+
+### Representação de fim de linha:
+
