@@ -11,7 +11,7 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ### Bibliotecas:
 
-As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".
+--- As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".
 Por exemplo: <stdio.h>
 
 ### Palavras Reservadas, Tipos de dados, Operadores condicionais e Operadores de repetição:
