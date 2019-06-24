@@ -11,18 +11,25 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ### Bibliotecas:
 
-### Palavras Reservadas:
-A linguagem C contém uma coleção de palavras reservadas previamente e cada uma foi colocada como uma possibilidade para o token de palavras reservadas.
+As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".
+Por exemplo: <stdio.h>
 
-### Tipos de dados:
+### Palavras Reservadas, Tipos de dados, Operadores condicionais e Operadores de repetição:
 
-### Struct:
+A linguagem C contém uma coleção de palavras reservadas previamente e cada uma foi colocada como uma possibilidade para os Tokens de palavras reservadas, porém no caso de tipos de dados, operadores condicionais e de repetição, que utilizam uma lógica semelhante à palavras reservadas para identificar os Tokens, houve a preferência de colocar uma especificidade para haver mais clareza na identificação.
 
 ### Endereço:
 
-### Condicionais:
+Todo valor de endereço é reconhecido sendo iniciado com "&" seguido de caracteres que sejam o símbolo "_" , qualquer letra do alfabeto, seja maiúscula ou minúscula ou um valor numérico inteiro, contudo os números só são aceitos se não forem o primeiro carácter após o "&".
+Exemplos de tokens reconhecidos:
+&valor
+&valor1
+&v4l0r
 
-### Laços:
+Exemplos de tokens não reconhecidos:
+
+&1valor
+&2134
 
 ### Operadores matemáticos:
 
