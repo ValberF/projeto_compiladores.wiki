@@ -11,7 +11,7 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ### Bibliotecas:
 
->As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".
+>As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".`<br>`
 Por exemplo: <stdio.h>
 
 ### Palavras Reservadas, Tipos de dados, Operadores condicionais e Operadores de repetição:
@@ -20,16 +20,16 @@ Por exemplo: <stdio.h>
 
 ### Endereço:
 
-Todo valor de endereço é reconhecido sendo iniciado com "&" seguido de caracteres que sejam o símbolo "_" , qualquer letra do alfabeto, seja maiúscula ou minúscula ou um valor numérico inteiro, contudo os números só são aceitos se não forem o primeiro carácter após o "&".
-Exemplos de tokens reconhecidos:
-&valor
-&valor1
-&v4l0r
+Todo valor de endereço é reconhecido sendo iniciado com "&" seguido de caracteres que sejam o símbolo "_" , qualquer letra do alfabeto, seja maiúscula ou minúscula ou um valor numérico inteiro, contudo os números só são aceitos se não forem o primeiro carácter após o "&".`<br>`
+Exemplos de tokens reconhecidos:`<br>`
+&valor`<br>`
+&valor1`<br>`
+&v4l0r`<br>`
 
-Exemplos de tokens não reconhecidos:
+Exemplos de tokens não reconhecidos:`<br>`
 
-&1valor
-&2134
+&1valor`<br>`
+&2134`<br>`
 
 ### Operadores matemáticos:
 
