@@ -11,49 +11,119 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ### Bibliotecas:
 
-As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".
-Por exemplo: <stdio.h>
+As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".  
+Por exemplo:  
+<stdio.h>  
+<calculadora.h>  
 
 ### Palavras Reservadas, Tipos de dados, Operadores condicionais e Operadores de repetição:
 
 A linguagem C contém uma coleção de palavras reservadas previamente e cada uma foi colocada como uma possibilidade para os Tokens de palavras reservadas, porém no caso de tipos de dados, operadores condicionais e de repetição, que utilizam uma lógica semelhante à palavras reservadas para identificar os Tokens, houve a preferência de colocar uma especificidade para haver mais clareza na identificação.
 
-### Endereço:
-
-Todo valor de endereço é reconhecido sendo iniciado com "&" seguido de caracteres que sejam o símbolo "_" , qualquer letra do alfabeto, seja maiúscula ou minúscula ou um valor numérico inteiro, contudo os números só são aceitos se não forem o primeiro carácter após o "&".
-Exemplos de tokens reconhecidos:
-&valor
-&valor1
-&v4l0r
-
-Exemplos de tokens não reconhecidos:
-
-&1valor
-&2134
-
-### Operadores matemáticos:
-
-### Operadores lógicos:
-
-### Operadores bit a bit:
-
-### Operadores de comparação:
-
-### Operadores de atribuição:
-
-### Representação dos números inteiros:
-
-### Representação dos números de ponto flutuante:
-
-### Strings:
-
-### Caracteres:
-
 ### Variáveis:
+Uma variável é reconhecida por iniciar com um símbolo "_" ou alguma letra do alfabeto, seja maiúscula ou minúscula ou um valor numérico inteiro, contudo só é reconhecido como variável se o valor número não for o primeiro carácter.
+Exemplos de tokens reconhecidos:  
+valor  
+valor1  
+v4l0r  
 
-### Símbolos:
+Exemplos de tokens não reconhecidos:  
+1valor  
+2134    
+
 
 ### Vetor:
 
-### Representação de fim de linha:
+Análogo à definição de variável, mas após o nome da variável existe uma abertura e fechamento de colchetes "[]", podendo ter um conteúdo númerico ou uma cadeia de carácteres dentro dos colchetes.  
+Exemplos de tokens reconhecidos:  
+valor[]  
+valor1[43]  
+v4l0r[TAMANHO]  
 
+Exemplos de tokens não reconhecidos:  
+1valor[]  
+2134[65]   
+
+### Endereço:
+
+Análogo à definição de variável, mas é sempre é iniciado com "&".  
+Exemplos de tokens reconhecidos:  
+&valor  
+&valor1  
+&v4l0r  
+
+Exemplos de tokens não reconhecidos:  
+&1valor  
+&2134  
+
+### Operadores matemáticos:
+Soma "+"  
+Subtração "-"  
+Multiplicação "*"  
+Divisão "/"  
+Resto da divisão inteira "%"  
+
+### Operadores lógicos:  
+Or "||"  
+And "&&"  
+Not "!"  
+
+### Operadores bit a bit:
+Bitwise AND "&"  
+Bitwise OR "|"  
+Bitwise XOR "^"  
+Bitwise NOT "~"  
+Bitwise deslocamento à direita ">>"  
+Bitwise deslocamento à esquerda "<<"  
+
+### Operadores de comparação:  
+Maior ">"  
+Menor "<"  
+Maior ou igual ">="  
+Menor ou igual "<="  
+Diferente "!="  
+Igual "=="   
+
+### Operadores de atribuição: 
+Atribuição simples "="  
+Atribuição de adição "+="  
+Atribuição de subtração "-="  
+Atribuição de multiplicação "*="  
+Atribuição de divisão "/="  
+Atribuição restante "%="  
+Atribuição de deslocamento à esquerda "<<="  
+Atribuição de deslocamento à direita ">>="  
+Atribuição AND bit a bit "&="  
+Atribuição OR exclusivo bit a bit "^="  
+Atribuição OR inclusivo bit a bit "|="  
+
+### Representação dos números inteiros:
+Os números inteiros são identificados como uma cadeia de carácteres que pode ou não iniciar com um sinal de + ou - seguido de apenas números, ou seja, que não existe a ocorrência de nenhum outro tipo de carácter, como por exemplo:  
+23  
+0  
+762  
+1  
+89954  
+
+### Representação dos números de ponto flutuante:
+Os números de ponto flutuante assim como os inteiros podem ou não iniciar com os sinais de + ou -, a diferença é a possibilidade de existir o símbolo "." para determinar as casas decimais como podemos ver a seguir:  
+54.2  
+.245  
+165.  
+145132.15435  
+
+### Caracteres:
+
+### Strings:
+Todo texto entre aspas duplas é reconhecido como uma string, como no exemplo a seguir:   
+"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eget ligula eu lectus lobortis condimentum. Aliquam nonummy auctor massa. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla at risus. Quisque purus magna, auctor et, sagittis ac, posuere eu, lectus. Nam mattis, felis ut adipiscing."
+
+### Símbolos: 
+Abre parênteses "("  
+Fecha parênteses ")"  
+Abre chaves "{"  
+Fecha chaves "}"  
+Vírgulas ","  
+
+### Representação de fim de linha:
+Apenas o ";" é reconhecido como fim de linha.
