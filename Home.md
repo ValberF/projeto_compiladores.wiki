@@ -11,12 +11,12 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ### Bibliotecas:
 
---- As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".
+>As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".
 Por exemplo: <stdio.h>
 
 ### Palavras Reservadas, Tipos de dados, Operadores condicionais e Operadores de repetição:
 
-A linguagem C contém uma coleção de palavras reservadas previamente e cada uma foi colocada como uma possibilidade para os Tokens de palavras reservadas, porém no caso de tipos de dados, operadores condicionais e de repetição, que utilizam uma lógica semelhante à palavras reservadas para identificar os Tokens, houve a preferência de colocar uma especificidade para haver mais clareza na identificação.
+>A linguagem C contém uma coleção de palavras reservadas previamente e cada uma foi colocada como uma possibilidade para os Tokens de palavras reservadas, porém no caso de tipos de dados, operadores condicionais e de repetição, que utilizam uma lógica semelhante à palavras reservadas para identificar os Tokens, houve a preferência de colocar uma especificidade para haver mais clareza na identificação.
 
 ### Endereço:
 
