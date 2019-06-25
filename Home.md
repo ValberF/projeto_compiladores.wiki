@@ -11,10 +11,11 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 
 ### Bibliotecas:
 
-As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<", nomedabiblioteca.h e fechando com ">".  
+As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<" ou ", nomedabiblioteca.h e fechando com ">" ou ".  
 Por exemplo:  
 <stdio.h>  
-<calculadora.h>  
+<calculadora.h>
+"biblioteca.h"  
 
 ### Palavras Reservadas, Tipos de dados, Operadores condicionais e Operadores de repetição:
 
@@ -113,9 +114,15 @@ Os números de ponto flutuante assim como os inteiros podem ou não iniciar com 
 145132.15435  
 
 ### Caracteres:
+O tipo char é utilizado para representar caracteres. Toda letra ou simbolo entre aspas simples é reconhecida como caractere, como os exemplos que seguem:
+'a'
+'b'
+'c'
+'/'
+
 
 ### Strings:
-Todo texto entre aspas duplas é reconhecido como uma string, como no exemplo a seguir:   
+Todo texto entre aspas duplas é reconhecido como uma string (vetor de caracteres na linguagem c), como no exemplo a seguir:   
 "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eget ligula eu lectus lobortis condimentum. Aliquam nonummy auctor massa. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla at risus. Quisque purus magna, auctor et, sagittis ac, posuere eu, lectus. Nam mattis, felis ut adipiscing."
 
 ### Símbolos: 
