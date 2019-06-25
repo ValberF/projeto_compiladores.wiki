@@ -14,9 +14,9 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<" ou ", nomedabiblioteca.h e fechando com ">" ou ".  
 Por exemplo:
   
-"biblioteca.h"  
-<stdio.h>  
-<calculadora.h>   
+`"biblioteca.h"  `
+`<stdio.h>  `
+`<calculadora.h> `  
 
 ### Palavras Reservadas, Tipos de dados, Operadores condicionais e Operadores de repetição:
 
@@ -25,38 +25,38 @@ A linguagem C contém uma coleção de palavras reservadas previamente e cada um
 ### Variáveis:
 Uma variável é reconhecida por iniciar com um símbolo "_" ou alguma letra do alfabeto, seja maiúscula ou minúscula ou um valor numérico inteiro, contudo só é reconhecido como variável se o valor número não for o primeiro carácter.
 Exemplos de tokens reconhecidos:  
-valor  
-valor1  
-v4l0r  
+`valor  `
+`valor1  `
+`v4l0r ` 
 
 Exemplos de tokens não reconhecidos:  
-1valor  
-2134    
+`1valor  `
+`2134  `  
 
 
 ### Vetor:
 
 Análogo à definição de variável, mas após o nome da variável existe uma abertura e fechamento de colchetes "[]", podendo ter um conteúdo númerico ou uma cadeia de carácteres dentro dos colchetes.  
 Exemplos de tokens reconhecidos:  
-valor[]  
-valor1[43]  
-v4l0r[TAMANHO]  
+`valor[]  `
+`valor1[43]  `
+`v4l0r[TAMANHO] ` 
 
 Exemplos de tokens não reconhecidos:  
-1valor[]  
-2134[65]   
+`1valor[]  `
+`2134[65] `  
 
 ### Endereço:
 
 Análogo à definição de variável, mas é sempre é iniciado com "&".  
 Exemplos de tokens reconhecidos:  
-&valor  
-&valor1  
-&v4l0r  
+`&valor  `
+`&valor1  `
+`&v4l0r`  
 
 Exemplos de tokens não reconhecidos:  
-&1valor  
-&2134  
+`&1valor  `
+`&2134  `
 
 ### Operadores matemáticos:
 Soma "+"  
@@ -101,30 +101,30 @@ Atribuição OR inclusivo bit a bit "|="
 
 ### Representação dos números inteiros:
 Os números inteiros são identificados como uma cadeia de carácteres que pode ou não iniciar com um sinal de + ou - seguido de apenas números, ou seja, que não existe a ocorrência de nenhum outro tipo de carácter, como por exemplo:  
-23  
-0  
-762  
-1  
-89954  
+`23  `
+`0  `
+`762  `
+`1  `
+`89954`  
 
 ### Representação dos números de ponto flutuante:
 Os números de ponto flutuante assim como os inteiros podem ou não iniciar com os sinais de + ou -, a diferença é a possibilidade de existir o símbolo "." para determinar as casas decimais como podemos ver a seguir:  
-54.2  
-.245  
-165.  
-145132.15435  
+`54.2  `
+`.245  `
+`165.  `
+`145132.15435  `
 
 ### Caracteres:
 O tipo char é utilizado para representar caracteres. Toda letra ou simbolo entre aspas simples é reconhecida como caractere, como os exemplos que seguem:  
-'a'  
-'b'  
-'c'  
-'/'  
+`'a'  `
+`'b'  `
+`'c'  `
+`'/' ` 
 
 
 ### Strings:
 Todo texto entre aspas duplas é reconhecido como uma string (vetor de caracteres na linguagem c), como no exemplo a seguir:   
-"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eget ligula eu lectus lobortis condimentum. Aliquam nonummy auctor massa. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla at risus. Quisque purus magna, auctor et, sagittis ac, posuere eu, lectus. Nam mattis, felis ut adipiscing."
+`"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eget ligula eu lectus lobortis condimentum. Aliquam nonummy auctor massa. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Nulla at risus. Quisque purus magna, auctor et, sagittis ac, posuere eu, lectus. Nam mattis, felis ut adipiscing."`
 
 ### Símbolos: 
 Abre parênteses "("  
