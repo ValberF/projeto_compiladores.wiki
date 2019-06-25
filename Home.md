@@ -15,6 +15,8 @@ As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<" ou ",
 Por exemplo:  
 <stdio.h>  
 <calculadora.h>
+
+***
 "biblioteca.h"  
 
 ### Palavras Reservadas, Tipos de dados, Operadores condicionais e Operadores de repetição:
