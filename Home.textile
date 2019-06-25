@@ -12,7 +12,8 @@ Escolhemos a linguagem C, o motivo foi a familiaridade que nos é dada desde o i
 ### Bibliotecas:
 
 As bibliotecas da linguagem são reconhecidas iniciando com o símbolo "<" ou ", nomedabiblioteca.h e fechando com ">" ou ".  
-Por exemplo:  
+Por exemplo:
+  
 <stdio.h>  
 <calculadora.h>
 "biblioteca.h"  
