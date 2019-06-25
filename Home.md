@@ -115,11 +115,11 @@ Os números de ponto flutuante assim como os inteiros podem ou não iniciar com 
 145132.15435  
 
 ### Caracteres:
-O tipo char é utilizado para representar caracteres. Toda letra ou simbolo entre aspas simples é reconhecida como caractere, como os exemplos que seguem:
-'a'
-'b'
-'c'
-'/'
+O tipo char é utilizado para representar caracteres. Toda letra ou simbolo entre aspas simples é reconhecida como caractere, como os exemplos que seguem:  
+'a'  
+'b'  
+'c'  
+'/'  
 
 
 ### Strings:
