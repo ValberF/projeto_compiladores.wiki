@@ -124,9 +124,9 @@ O tipo char é utilizado para representar caracteres. Toda letra ou simbolo entr
 
 ### Strings:
 Todo texto entre aspas duplas é reconhecido como uma string (vetor de caracteres na linguagem c), como no exemplo a seguir:   
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eget ligula eu lectus lobortis condimentum. Aliquam 
-     nonummy auctor massa. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
-     Nulla at risus. Quisque purus magna, auctor et, sagittis ac, posuere eu, lectus. Nam mattis, felis ut adipiscing."
+`"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Etiam eget ligula eu lectus lobortis condimentum. Aliquam 
+nonummy auctor massa. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. 
+Nulla at risus. Quisque purus magna, auctor et, sagittis ac, posuere eu, lectus. Nam mattis, felis ut adipiscing."`
 
 ### Símbolos: 
 Abre parênteses "("  
