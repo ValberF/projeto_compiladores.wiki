@@ -135,3 +135,11 @@ Vírgulas ","
 
 ### Representação de fim de linha:
 Apenas o ";" é reconhecido como fim de linha.
+
+# Analisador semântico
+
+## Gramática
+
+Para calcular uma determinada operação ou representar a árvore de sintaxe, a criação de uma gramática foi necessária para determinar as ordens de precedência corretamente, ou seja, como a árvore é percorrida de forma ascendente, operações como multiplicação e divisão precisam estar mais abaixo do que a soma e subtração.
+
+Para isso, definimos q uma `exp` pode gerar
