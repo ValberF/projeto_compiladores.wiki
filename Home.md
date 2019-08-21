@@ -142,4 +142,73 @@ Apenas o ";" é reconhecido como fim de linha.
 
 Para calcular uma determinada operação ou representar a árvore de sintaxe, a criação de uma gramática foi necessária para determinar as ordens de precedência corretamente, ou seja, como a árvore é percorrida de forma ascendente, operações como multiplicação e divisão precisam estar mais abaixo do que a soma e subtração.
 
-Para isso, definimos que uma `calc` que gera `calc exp EOL` e chama a impressão da árvore gerada e libera os nós que foram alocados durante a execução do programa. Um `exp` gera um `termo` ou um `exp ADD termo` que aloca os filhos respectivos a operação de soma ou um `exp SUB termo` que é análogo ao anterior, mas respectivo a operação de subtração. Após isso, temos um novo "símbolo gerador" que é o `termo` que gera um `fator` ou `termo MUL fator` ou `termo DIV fator`, que são as operações de multiplicação e divisão, respectivamente a MUL e DIV. E finalizando, temos outro "símbolo gerador" `fator` que gera o terminal `NUM`. A partir dessa ordem da gramática, todas as operações de soma e subtração vão tender a ficar na parte mais superior da árvore, dando prioridade para as operações de multiplicação e divisão.
+Para isso, definimos que uma `calc` que gera `exp EOL` e chama a impressão da árvore gerada e libera os nós que foram alocados durante a execução do programa:
+
+    { imprimir_arvore($1); liberar_no($1);} 
+
+Um `exp` gera um `termo` ou um `exp ADD termo` que aloca os filhos respectivos a operação de soma:
+
+    { No** filhos = (No**) malloc(sizeof(No*)*3);
+      filhos[0] = $1;
+      filhos[1] = novo_no("+", NULL, 0);
+      filhos[2] = $3;
+      $$ = novo_no("exp", filhos, 3);}
+
+Ou um `exp SUB termo` que é análogo ao anterior, mas respectivo a operação de subtração:
+
+    { No** filhos = (No**) malloc(sizeof(No*)*3);
+      filhos[0] = $1;
+      filhos[1] = novo_no("-", NULL, 0);
+      filhos[2] = $3;
+      $$ = novo_no("exp", filhos, 3);}
+
+Após isso, temos um novo "símbolo gerador" que é o `termo` que gera um `fator` ou `termo MUL fator` ou `termo DIV fator`, que são as operações de multiplicação e divisão, respectivamente a MUL e DIV:
+
+    { No** filhos = (No**) malloc(sizeof(No*)*3);     { No** filhos = (No**) malloc(sizeof(No*)*3);
+      filhos[0] = $1;                                   filhos[0] = $1;
+      filhos[1] = novo_no("*", NULL, 0);                filhos[1] = novo_no("/", NULL, 0);
+      filhos[2] = $3;                                   filhos[2] = $3;
+      $$ = novo_no("termo", filhos, 3);}                $$ = novo_no("termo", filhos, 3);}
+      
+
+E finalizando, temos outro "símbolo gerador" `fator` que gera o terminal `NUM` como único filho:
+
+    { No** filhos = (No**) malloc(sizeof(No*));
+      filhos[0] = novo_no($1,NULL,0); 
+      $$ = novo_no("fator", filhos, 1); } 
+
+A partir dessa ordem da gramática, todas as operações de soma e subtração vão tender a ficar na parte mais superior da árvore, dando prioridade para as operações de multiplicação e divisão.
+
+## Implementações da árvore
+
+Começamos com as funções básicas da construção de uma árvore que é a alocação e a liberação dos nós:
+
+    No* allocar_no(int num_filhos) {
+        return (No*) malloc(sizeof(No)* num_filhos);
+    }
+
+    void liberar_no(No* no) {
+        free(no);
+    }
+
+Uma função para criar um novo nó que recebe o token ou o valor terminal referente a esse nó, os filhos que esse nó vai ter e a quantidade de filhos:
+
+    No* novo_no(char token[50], No** filhos, int num_filhos) {
+        No* no = allocar_no(num_filhos);
+        snprintf(no->token, 50, "%s", token);
+        no->num_filhos= num_filhos;
+        no->filhos = filhos;
+        return no;
+    }
+
+E a função de imprimir a árvore que constrói toda a árvore com a raiz e chamadas recursivas de seus filhos:
+
+    void imprimir_arvore(No* raiz) {
+        printf("(%s)", raiz->token);
+        int i;
+        printf(" -> ");
+        for (i = 0; i < raiz->num_filhos; i++){  
+            imprimir_arvore(raiz->filhos[i]);
+            if(raiz->filhos[i]->filhos == NULL) printf("(null)\n");
+        }
+    }
